@@ -1,0 +1,581 @@
+{
+  "header": {
+    "brandName": "Fitness Coach",
+    "tagline": "AI Powered",
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "successStories": "Success Stories",
+    "testimonials": "Testimonials",
+    "pricing": "Pricing",
+    "faq": "FAQ"
+  },
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "titleLine1": "Your AI-Powered",
+    "titleLine2": "Personal Fitness",
+    "titleLine3": "Coach",
+    "subtitle": "Transform your body and mind with personalized workouts, nutrition plans, and real-time coaching powered by advanced artificial intelligence.",
+    "cta": "Start Your Journey",
+    "ctaSecondary": "Watch Demo",
+    "badge": "AI-Powered",
+    "rating": "4.9/5 Rating",
+    "downloads": "50K+ Downloads",
+    "users": "Join 50,000+ users",
+    "mockupGreeting": "Good Morning!",
+    "mockupSubtitle": "Ready for your workout?",
+    "mockupProgress": "Today's Progress",
+    "mockupCalories": "Calories",
+    "mockupWorkout": "Workout",
+    "mockupSteps": "Steps",
+    "mockupQuickStart": "Quick Start",
+    "mockupWorkoutBtn": "Workout",
+    "mockupAICoach": "AI Coach",
+    "mockupChat": "Chat"
+  },
+  "features": {
+    "title": "Why Choose AI Fitness?",
+    "subtitle": "Experience the future of fitness with our cutting-edge AI technology",
+    "personalized": {
+      "title": "Personalized Workouts",
+      "description": "AI creates custom workout plans based on your goals, fitness level, and preferences."
+    },
+    "formAnalysis": {
+      "title": "Real-time Form Analysis",
+      "description": "Get instant feedback on your exercise form using computer vision technology."
+    },
+    "progress": {
+      "title": "Smart Progress Tracking",
+      "description": "Track your fitness journey with intelligent analytics and insights."
+    },
+    "nutrition": {
+      "title": "AI Nutrition Coach",
+      "description": "Get personalized meal plans and nutrition advice tailored to your goals."
+    },
+    "community": {
+      "title": "Global Community",
+      "description": "Connect with fitness enthusiasts worldwide and share your achievements."
+    },
+    "mobile": {
+      "title": "Mobile First",
+      "description": "Access your workouts anywhere with our responsive mobile app."
+    },
+    "availability": {
+      "title": "24/7 Availability",
+      "description": "Your AI coach is always available whenever you need motivation or guidance."
+    },
+    "achievements": {
+      "title": "Achievement System",
+      "description": "Earn badges and rewards as you reach milestones in your fitness journey."
+    },
+    "cta": "Explore All Features"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "It Works",
+    "description": "Get started in just 3 simple steps and transform your fitness journey with AI",
+    "step1": {
+      "title": "Scan & Analyze",
+      "description": "Take a quick body scan using your phone camera. Our AI analyzes your posture, body composition, and fitness level.",
+      "features": "3D body analysis, Posture assessment, Fitness level detection, Goal identification",
+      "stepText": "Step 1 of 3"
+    },
+    "step2": {
+      "title": "AI Creates Your Plan",
+      "description": "Our advanced AI creates a personalized workout and nutrition plan tailored specifically to your body and goals.",
+      "features": "Custom workout routines, Personalized meal plans, Progress tracking, Adaptive scheduling",
+      "stepText": "Step 2 of 3"
+    },
+    "step3": {
+      "title": "Train & Transform",
+      "description": "Follow your AI coach guidance with real-time form corrections and motivation to achieve your fitness goals.",
+      "features": "Real-time coaching, Form corrections, Progress monitoring, Achievement rewards",
+      "stepText": "Step 3 of 3"
+    },
+    "cta": "Start Your Transformation"
+  },
+  "successStories": {
+    "title": "Success Stories",
+    "subtitle": "Real",
+    "description": "See how our AI fitness coach has transformed lives around the world",
+    "achievementsTitle": "Key Achievements",
+    "before": "Before",
+    "after": "After",
+    "beforeDescription": "Struggled with consistency and motivation",
+    "afterDescription": "Now runs marathons and feels incredible",
+    "story": {
+      "name": "Jessica Martinez",
+      "title": "Marketing Executive, 28",
+      "quote": "The AI coach understood my busy schedule and created workouts that actually fit my life. I've never been stronger or more confident!",
+      "stats": {
+        "weight": {
+          "value": "25 lbs",
+          "label": "Weight Lost"
+        },
+        "muscle": {
+          "value": "8 lbs",
+          "label": "Muscle Gained"
+        },
+        "duration": {
+          "value": "6 months",
+          "label": "Duration"
+        }
+      },
+      "achievements": "Lost 25 lbs, Gained 8 lbs muscle, Completed first marathon, Improved sleep quality"
+    },
+    "cta": "Start Your Success Story"
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "subtitle": "What Our",
+    "description": "Join thousands of satisfied users who have transformed their lives with our AI fitness coach",
+    "testimonial": {
+      "quote": "As someone who works long hours, the quick 20-minute workouts are perfect. The AI knows exactly what I need and when I need it. Best fitness investment ever!",
+      "author": {
+        "name": "Mike Chen",
+        "title": "Software Developer"
+      }
+    },
+    "stats": {
+      "users": {
+        "value": "50K+",
+        "label": "Active Users"
+      },
+      "rating": {
+        "value": "4.9★",
+        "label": "App Store Rating"
+      },
+      "success": {
+        "value": "95%",
+        "label": "Success Rate"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Choose Your Plan",
+    "subtitle": "Start your fitness transformation today",
+    "description": "Select the perfect plan for your fitness journey. All plans include our core AI features with different levels of personalization and support.",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "save40": "Save 40%",
+    "mostPopular": "Most Popular",
+    "guarantee": "30-Day Money Back Guarantee",
+    "testimonial": "I've tried many fitness apps, but this one actually works. The AI coach is like having a personal trainer 24/7.",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "description": "Perfect for beginners",
+        "price": "$0",
+        "period": "/month",
+        "buttonText": "Get Started",
+        "features": "Basic workout plans,Progress tracking,Community access,Mobile app",
+        "originalPrice": null,
+        "savings": null
+      },
+      "pro": {
+        "name": "Pro",
+        "description": "Most popular choice",
+        "price": "$19",
+        "period": "/month",
+        "buttonText": "Go Pro",
+        "features": "AI-powered workouts,Form analysis,Nutrition coaching,Advanced analytics,Priority support",
+        "originalPrice": "$29",
+        "savings": "Save $10"
+      },
+      "elite": {
+        "name": "Elite",
+        "description": "For serious athletes",
+        "price": "$39",
+        "period": "/month",
+        "buttonText": "Go Premium",
+        "features": "Everything in Pro,Personal trainer AI,Custom meal plans,1-on-1 coaching calls,Premium community",
+        "originalPrice": "$59",
+        "savings": "Save $20"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "What Our Users Say",
+    "subtitle": "Join thousands of satisfied users who transformed their fitness with AI",
+    "description": "Real stories from real people who achieved their fitness goals with our AI-powered platform",
+    "testimonial": {
+      "quote": "This app completely changed my approach to fitness. The AI coach understands my body better than any trainer I've worked with.",
+      "author": {
+        "name": "Michael Chen",
+        "title": "Software Engineer, Lost 30 lbs"
+      }
+    },
+    "stats": {
+      "users": {
+        "value": "50K+",
+        "label": "Happy Users"
+      },
+      "rating": {
+        "value": "4.9",
+        "label": "App Store Rating"
+      },
+      "success": {
+        "value": "95%",
+        "label": "Success Rate"
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know",
+    "description": "Find answers to common questions about our AI-powered fitness platform",
+    "faqs": [
+      {
+        "question": "How does the AI coach work?",
+        "answer": "Our AI coach analyzes your fitness level, goals, and preferences to create personalized workout plans. It adapts to your progress and provides real-time feedback during exercises."
+      },
+      {
+        "question": "Is there a free trial available?",
+        "answer": "Yes! We offer a 7-day free trial for all new users. You can experience all premium features without any commitment."
+      },
+      {
+        "question": "Can I use the app offline?",
+        "answer": "Yes, you can download workout plans and use the app offline. However, AI features and real-time analysis require an internet connection."
+      },
+      {
+        "question": "What devices are supported?",
+        "answer": "Our app works on iOS and Android devices. We also have a web version that works on all modern browsers."
+      },
+      {
+        "question": "How accurate is the form analysis?",
+        "answer": "Our AI form analysis is 95% accurate and uses advanced computer vision to track your movements and provide real-time feedback."
+      },
+      {
+        "question": "Can I cancel my subscription anytime?",
+        "answer": "Yes, you can cancel your subscription at any time. You'll continue to have access to premium features until the end of your billing period."
+      },
+      {
+        "question": "Do you offer nutrition guidance?",
+        "answer": "Yes! Our Pro and Elite plans include personalized nutrition coaching with meal plans tailored to your fitness goals."
+      },
+      {
+        "question": "Is my data secure?",
+        "answer": "Absolutely. We use enterprise-grade encryption and never share your personal data with third parties. Your privacy is our priority."
+      }
+    ],
+    "contactTitle": "Still have questions?",
+    "contactDescription": "Our support team is here to help you get the most out of your fitness journey.",
+    "contactButton": "Contact Support"
+  },
+  "download": {
+    "title": {
+      "part1": "Ready to",
+      "part2": "Transform Your Life?"
+    },
+    "description": "Join over 100,000 users who have already transformed their bodies and minds with our AI-powered fitness coach. Start your journey today!",
+    "freeTrial": "Start your 7-day free trial",
+    "download": {
+      "ios": "Download for iOS",
+      "android": "Download for Android"
+    },
+    "stats": {
+      "users": "100K+ Users",
+      "rating": "4.9★ Rating",
+      "app": "Best App 2024",
+      "secure": "100% Secure"
+    },
+    "features": {
+      "noCard": "No Credit Card Required",
+      "cancel": "Cancel Anytime",
+      "fullAccess": "Full Access",
+      "support": "24/7 Support"
+    }
+  },
+  "cta": {
+    "title": "Ready to Transform Your Fitness?",
+    "subtitle": "Join thousands of users who are already experiencing the future of fitness",
+    "button": "Start Your Free Trial"
+  },
+  "footer": {
+    "brandName": "Fitness Coach",
+    "description": "Follow us for fitness tips and success stories",
+    "links": {
+      "company": "Company",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "support": "Support",
+      "about": "About Us"
+    },
+    "stats": {
+      "title": "Our Impact",
+      "users": "Active Users",
+      "workouts": "Workouts Completed",
+      "success": "Success Rate"
+    },
+    "copyright": "© 2024 AI Fitness Coach. All rights reserved."
+  },
+  "admin": {
+    "sidebar": {
+      "title": "Admin Panel",
+      "dashboard": "Dashboard",
+      "users": "Users",
+      "workouts": "Workouts",
+      "nutrition": "Nutrition",
+      "challenges": "Challenges",
+      "content": "Content",
+      "notifications": "Notifications",
+      "subscriptions": "Subscriptions",
+      "analytics": "Analytics",
+      "settings": "Settings",
+      "adminName": "Admin User",
+      "adminRole": "Administrator",
+      "help": "Help",
+      "logout": "Logout"
+    },
+    "header": {
+      "searchPlaceholder": "Search...",
+      "language": "Language",
+      "adminName": "Admin User",
+      "adminRole": "Administrator",
+      "myAccount": "My Account",
+      "profile": "Profile",
+      "settings": "Settings",
+      "logout": "Logout"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Welcome back! Here's what's happening with your fitness app today.",
+      "stats": {
+        "totalUsers": "Total Users",
+        "premiumSubscriptions": "Premium Subscriptions",
+        "monthlyRevenue": "Monthly Revenue",
+        "retentionRate": "Retention Rate"
+      },
+      "activities": {
+        "newUser": "New user registered",
+        "newSubscription": "New premium subscription",
+        "workoutCompleted": "Workout completed",
+        "challengeStarted": "Challenge started"
+      },
+      "features": {
+        "workouts": "Workouts",
+        "nutrition": "Nutrition",
+        "challenges": "Challenges"
+      },
+      "recentActivity": "Recent Activity",
+      "recentActivityDesc": "Latest activities in your system",
+      "topFeatures": "Most Used Features",
+      "topFeaturesDesc": "Most popular features this month",
+      "viewAllActivity": "View All Activity",
+      "viewAllFeatures": "View All Features",
+      "quickActions": "Quick Actions",
+      "quickActionsDesc": "Common administrative tasks",
+      "actions": {
+        "manageUsers": "Manage Users",
+        "manageWorkouts": "Manage Workouts",
+        "manageChallenges": "Manage Challenges",
+        "sendNotifications": "Send Notifications"
+      }
+    },
+    "users": {
+      "title": "User Management",
+      "subtitle": "Manage your fitness app users, subscriptions, and permissions",
+      "searchPlaceholder": "Search users...",
+      "filterByStatus": "Filter by status",
+      "allUsers": "All Users",
+      "premiumUsers": "Premium Users",
+      "freeUsers": "Free Users",
+      "bannedUsers": "Banned Users",
+      "exportData": "Export Data",
+      "lastActive": "Last active",
+      "subscription": "Subscription",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "editUser": "Edit User",
+      "upgradeToPremium": "Upgrade to Premium",
+      "downgradeToFree": "Downgrade to Free",
+      "banUser": "Ban User",
+      "unbanUser": "Unban User",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "workouts": {
+      "title": "Workout Management",
+      "subtitle": "Create and manage workout routines, categories, and AI recommendations",
+      "searchPlaceholder": "Search workouts...",
+      "filterByCategory": "Filter by category",
+      "filterByLevel": "Filter by level",
+      "allCategories": "All Categories",
+      "allLevels": "All Levels",
+      "cardio": "Cardio",
+      "strength": "Strength",
+      "flexibility": "Flexibility",
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced",
+      "addWorkout": "Add Workout",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "editWorkout": "Edit Workout",
+      "previewVideo": "Preview Video",
+      "deleteWorkout": "Delete Workout",
+      "categories": "Workout Categories",
+      "categoriesDesc": "Manage workout categories and their settings"
+    },
+    "nutrition": {
+      "title": "Nutrition Management",
+      "subtitle": "Manage recipes, meal plans, and nutrition content",
+      "searchPlaceholder": "Search recipes...",
+      "filterByCategory": "Filter by category",
+      "allCategories": "All Categories",
+      "breakfast": "Breakfast",
+      "lunch": "Lunch",
+      "dinner": "Dinner",
+      "snack": "Snack",
+      "addRecipe": "Add Recipe",
+      "recipes": "Recipes",
+      "mealPlans": "Meal Plans",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "editRecipe": "Edit Recipe",
+      "deleteRecipe": "Delete Recipe",
+      "viewPlan": "View Plan",
+      "editPlan": "Edit Plan",
+      "deletePlan": "Delete Plan",
+      "categories": "Recipe Categories",
+      "categoriesDesc": "Manage recipe categories and nutrition information"
+    },
+    "challenges": {
+      "title": "Challenges & Gamification",
+      "subtitle": "Create and manage fitness challenges, badges, and leaderboards",
+      "searchPlaceholder": "Search challenges...",
+      "filterByStatus": "Filter by status",
+      "allStatuses": "All Statuses",
+      "active": "Active",
+      "upcoming": "Upcoming",
+      "completed": "Completed",
+      "createChallenge": "Create Challenge",
+      "challenges": "Challenges",
+      "badges": "Badges",
+      "leaderboard": "Leaderboard",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "editChallenge": "Edit Challenge",
+      "pauseChallenge": "Pause Challenge",
+      "startChallenge": "Start Challenge",
+      "deleteChallenge": "Delete Challenge",
+      "leaderboardDesc": "Top performing users in challenges"
+    },
+    "content": {
+      "title": "Content Management",
+      "subtitle": "Manage blog posts, AI settings, and media library",
+      "searchPlaceholder": "Search content...",
+      "filterByType": "Filter by type",
+      "allTypes": "All Types",
+      "fitness": "Fitness",
+      "nutrition": "Nutrition",
+      "wellness": "Wellness",
+      "createPost": "Create Post",
+      "blog": "Blog",
+      "aiSettings": "AI Settings",
+      "media": "Media",
+      "actions": "Actions",
+      "viewPost": "View Post",
+      "editPost": "Edit Post",
+      "viewAnalytics": "View Analytics",
+      "deletePost": "Delete Post",
+      "mediaLibrary": "Media Library",
+      "mediaLibraryDesc": "Manage your media files and assets"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "subtitle": "Manage push notifications and user targeting",
+      "searchPlaceholder": "Search campaigns...",
+      "filterByStatus": "Filter by status",
+      "allStatuses": "All Statuses",
+      "sent": "Sent",
+      "scheduled": "Scheduled",
+      "draft": "Draft",
+      "createCampaign": "Create Campaign",
+      "campaigns": "Campaigns",
+      "scheduled": "Scheduled",
+      "segments": "Segments",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "editCampaign": "Edit Campaign",
+      "sendNow": "Send Now",
+      "deleteCampaign": "Delete Campaign",
+      "editSchedule": "Edit Schedule",
+      "cancelSchedule": "Cancel Schedule",
+      "editSegment": "Edit Segment",
+      "viewUsers": "View Users",
+      "deleteSegment": "Delete Segment"
+    },
+    "subscriptions": {
+      "title": "Subscriptions & Pricing",
+      "subtitle": "Manage subscription plans, pricing, and platform integrations",
+      "searchPlaceholder": "Search plans...",
+      "filterByStatus": "Filter by status",
+      "allStatuses": "All Statuses",
+      "active": "Active",
+      "inactive": "Inactive",
+      "createPlan": "Create Plan",
+      "plans": "Plans",
+      "revenue": "Revenue",
+      "integrations": "Integrations",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "viewSubscribers": "View Subscribers",
+      "viewAnalytics": "View Analytics",
+      "deletePlan": "Delete Plan",
+      "configure": "Configure",
+      "syncNow": "Sync Now"
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Manage app settings, admin users, and system configuration",
+      "saveChanges": "Save Changes",
+      "general": "General",
+      "admins": "Admins",
+      "apiKeys": "API Keys",
+      "legal": "Legal",
+      "appSettings": "App Settings",
+      "appSettingsDesc": "Configure general application settings",
+      "appName": "App Name",
+      "defaultLanguage": "Default Language",
+      "defaultTheme": "Default Theme",
+      "timezone": "Timezone",
+      "featureToggles": "Feature Toggles",
+      "featureTogglesDesc": "Enable or disable app features",
+      "adminUsers": "Admin Users",
+      "addAdmin": "Add Admin",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "editPermissions": "Edit Permissions",
+      "removeAdmin": "Remove Admin",
+      "addApiKey": "Add API Key",
+      "viewKey": "View Key",
+      "deleteKey": "Delete Key",
+      "legalDocuments": "Legal Documents",
+      "legalDocumentsDesc": "Manage privacy policy, terms of service, and other legal documents",
+      "systemStatus": "System Status",
+      "systemStatusDesc": "Monitor system health and service status"
+    },
+    "analytics": {
+      "title": "Analytics",
+      "subtitle": "Track user behavior, engagement, and app performance",
+      "overview": "Overview",
+      "users": "Users",
+      "features": "Features",
+      "funnel": "Funnel",
+      "deviceStats": "Device Statistics",
+      "deviceStatsDesc": "User distribution across platforms",
+      "userRetention": "User Retention",
+      "userRetentionDesc": "Track how users return over time",
+      "featureUsage": "Feature Usage",
+      "featureUsageDesc": "Most popular app features",
+      "conversionFunnel": "Conversion Funnel",
+      "conversionFunnelDesc": "Track user journey from download to premium"
+    }
+  }
+}

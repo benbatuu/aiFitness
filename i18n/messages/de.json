@@ -1,0 +1,580 @@
+{
+  "header": {
+    "brandName": "Fitness Trainer",
+    "tagline": "KI-gestützt",
+    "features": "Funktionen",
+    "howItWorks": "Wie es funktioniert",
+    "successStories": "Erfolgsgeschichten",
+    "testimonials": "Testimonials",
+    "pricing": "Preise",
+    "faq": "FAQ"
+  },
+  "nav": {
+    "home": "Startseite",
+    "features": "Funktionen",
+    "pricing": "Preise",
+    "about": "Über uns",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "titleLine1": "Ihr KI-gestützter",
+    "titleLine2": "Persönlicher Fitness",
+    "titleLine3": "Trainer",
+    "subtitle": "Verwandeln Sie Ihren Körper und Geist mit personalisierten Trainingsplänen, Ernährungsplänen und Echtzeit-Coaching, unterstützt von fortschrittlicher künstlicher Intelligenz.",
+    "cta": "Beginnen Sie Ihre Reise",
+    "ctaSecondary": "Demo Ansehen",
+    "badge": "KI-gestützt",
+    "rating": "4.9/5 Bewertung",
+    "downloads": "50K+ Downloads",
+    "users": "Schließen Sie sich 50.000+ Nutzern an",
+    "mockupGreeting": "Guten Morgen!",
+    "mockupSubtitle": "Bereit für Ihr Training?",
+    "mockupProgress": "Heutiger Fortschritt",
+    "mockupCalories": "Kalorien",
+    "mockupWorkout": "Training",
+    "mockupSteps": "Schritte",
+    "mockupQuickStart": "Schnellstart",
+    "mockupWorkoutBtn": "Training",
+    "mockupAICoach": "KI-Trainer",
+    "mockupChat": "Chat"
+  },
+  "features": {
+    "title": "Warum AI Fitness Wählen?",
+    "subtitle": "Erleben Sie die Zukunft des Fitness mit unserer modernsten KI-Technologie",
+    "personalized": {
+      "title": "Personalisierte Workouts",
+      "description": "KI erstellt maßgeschneiderte Trainingspläne basierend auf Ihren Zielen, Fitnesslevel und Präferenzen."
+    },
+    "formAnalysis": {
+      "title": "Echtzeit-Formanalyse",
+      "description": "Erhalten Sie sofortiges Feedback zu Ihrer Übungsform mit Computer-Vision-Technologie."
+    },
+    "progress": {
+      "title": "Intelligente Fortschrittsverfolgung",
+      "description": "Verfolgen Sie Ihre Fitness-Reise mit intelligenten Analysen und Erkenntnissen."
+    },
+    "nutrition": {
+      "title": "KI-Ernährungscoach",
+      "description": "Erhalten Sie personalisierte Ernährungspläne und Ernährungsberatung, die auf Ihre Ziele zugeschnitten sind."
+    },
+    "community": {
+      "title": "Globale Gemeinschaft",
+      "description": "Verbinden Sie sich mit Fitness-Enthusiasten weltweit und teilen Sie Ihre Erfolge."
+    },
+    "mobile": {
+      "title": "Mobile First",
+      "description": "Greifen Sie überall auf Ihre Workouts zu mit unserer responsiven mobilen App."
+    },
+    "availability": {
+      "title": "24/7 Verfügbarkeit",
+      "description": "Ihr KI-Trainer ist immer verfügbar, wann immer Sie Motivation oder Anleitung benötigen."
+    },
+    "achievements": {
+      "title": "Erfolgs-System",
+      "description": "Verdienen Sie Abzeichen und Belohnungen, während Sie Meilensteine in Ihrer Fitness-Reise erreichen."
+    },
+    "cta": "Alle Funktionen Erkunden"
+  },
+  "howItWorks": {
+    "title": "Wie Es Funktioniert",
+    "subtitle": "Es Funktioniert",
+    "description": "Beginnen Sie in nur 3 einfachen Schritten und transformieren Sie Ihre Fitness-Reise mit KI",
+    "step1": {
+      "title": "Scannen und Analysieren",
+      "description": "Machen Sie einen schnellen Körperscan mit Ihrer Handykamera. Unsere KI analysiert Ihre Haltung, Körperzusammensetzung und Fitness-Level.",
+      "features": "3D-Körperanalyse, Haltungsbewertung, Fitness-Level-Erkennung, Zielidentifikation",
+      "stepText": "Schritt 1 von 3"
+    },
+    "step2": {
+      "title": "KI Erstellt Ihren Plan",
+      "description": "Unsere fortschrittliche KI erstellt einen personalisierten Trainings- und Ernährungsplan, der speziell auf Ihren Körper und Ihre Ziele zugeschnitten ist.",
+      "features": "Maßgeschneiderte Trainingsroutinen, Personalisierte Ernährungspläne, Fortschrittsverfolgung, Adaptive Planung",
+      "stepText": "Schritt 2 von 3"
+    },
+    "step3": {
+      "title": "Trainieren und Transformieren",
+      "description": "Folgen Sie der Anleitung Ihres KI-Trainers mit Echtzeit-Formkorrekturen und Motivation, um Ihre Fitness-Ziele zu erreichen.",
+      "features": "Echtzeit-Coaching, Formkorrekturen, Fortschrittsüberwachung, Erfolgsbelohnungen",
+      "stepText": "Schritt 3 von 3"
+    },
+    "cta": "Beginnen Sie Ihre Transformation"
+  },
+  "successStories": {
+    "title": "Erfolgsgeschichten",
+    "subtitle": "Echte",
+    "description": "Sehen Sie, wie unser KI-Fitness-Trainer Leben auf der ganzen Welt transformiert hat",
+    "achievementsTitle": "Hauptleistungen",
+    "before": "Vorher",
+    "after": "Nachher",
+    "beforeDescription": "Kämpfte mit Konsistenz und Motivation",
+    "afterDescription": "Läuft jetzt Marathons und fühlt sich unglaublich",
+    "story": {
+      "name": "Jessica Martinez",
+      "title": "Marketing-Managerin, 28",
+      "quote": "Der KI-Trainer verstand meinen vollen Terminkalender und erstellte Workouts, die wirklich in mein Leben passten. Ich war noch nie so stark und selbstbewusst!",
+      "stats": {
+        "weight": {
+          "value": "25 lbs",
+          "label": "Gewicht Verloren"
+        },
+        "muscle": {
+          "value": "8 lbs",
+          "label": "Muskeln Gewonnen"
+        },
+        "duration": {
+          "value": "6 Monate",
+          "label": "Dauer"
+        }
+      },
+      "achievements": "25 lbs verloren, 8 lbs Muskeln gewonnen, Ersten Marathon beendet, Schlafqualität verbessert"
+    },
+    "cta": "Beginnen Sie Ihre Erfolgsgeschichte"
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "subtitle": "Was Unsere",
+    "description": "Schließen Sie sich Tausenden zufriedener Nutzer an, die ihr Leben mit unserem KI-Fitness-Trainer transformiert haben",
+    "testimonial": {
+      "quote": "Als jemand, der lange Stunden arbeitet, sind die schnellen 20-Minuten-Workouts perfekt. Die KI weiß genau, was ich brauche und wann ich es brauche. Die beste Fitness-Investition aller Zeiten!",
+      "author": {
+        "name": "Mike Chen",
+        "title": "Software-Entwickler"
+      }
+    },
+    "stats": {
+      "users": {
+        "value": "50K+",
+        "label": "Aktive Nutzer"
+      },
+      "rating": {
+        "value": "4.9★",
+        "label": "App Store Bewertung"
+      },
+      "success": {
+        "value": "95%",
+        "label": "Erfolgsrate"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Wählen Sie Ihren Plan",
+    "subtitle": "Beginnen Sie heute Ihre Fitness-Transformation",
+    "description": "Wählen Sie den perfekten Plan für Ihre Fitness-Reise. Alle Pläne enthalten unsere Kern-KI-Funktionen mit verschiedenen Personalisierungs- und Support-Leveln.",
+    "monthly": "Monatlich",
+    "annual": "Jährlich",
+    "save40": "40% Sparen",
+    "mostPopular": "Am Beliebtesten",
+    "guarantee": "30-Tage Geld-zurück-Garantie",
+    "testimonial": "Ich habe viele Fitness-Apps ausprobiert, aber diese funktioniert wirklich. Der KI-Coach ist wie ein persönlicher Trainer 24/7.",
+    "plans": {
+      "free": {
+        "name": "Kostenlos",
+        "description": "Perfekt für Anfänger",
+        "price": "0€",
+        "period": "/Monat",
+        "buttonText": "Loslegen",
+        "features": "Grundlegende Trainingspläne,Fortschrittsverfolgung,Community-Zugang,Mobile App",
+        "originalPrice": null,
+        "savings": null
+      },
+      "pro": {
+        "name": "Pro",
+        "description": "Beliebteste Wahl",
+        "price": "19€",
+        "period": "/Monat",
+        "buttonText": "Zu Pro Wechseln",
+        "features": "KI-gestützte Workouts,Formanalyse,Ernährungscoaching,Erweiterte Analysen,Prioritäts-Support",
+        "originalPrice": "29€",
+        "savings": "10€ Sparen"
+      },
+      "elite": {
+        "name": "Elite",
+        "description": "Für ernsthafte Athleten",
+        "price": "39€",
+        "period": "/Monat",
+        "buttonText": "Zu Premium Wechseln",
+        "features": "Alles aus Pro,Persönlicher Trainer-KI,Maßgeschneiderte Ernährungspläne,1-zu-1 Coaching-Anrufe,Premium-Community",
+        "originalPrice": "59€",
+        "savings": "20€ Sparen"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Was Unsere Nutzer Sagen",
+    "subtitle": "Schließen Sie sich Tausenden zufriedener Nutzer an, die ihr Fitness mit KI transformiert haben",
+    "description": "Echte Geschichten von echten Menschen, die ihre Fitness-Ziele mit unserer KI-gestützten Plattform erreicht haben",
+    "testimonial": {
+      "quote": "Diese App hat meinen Ansatz zum Fitness komplett verändert. Der KI-Coach versteht meinen Körper besser als jeder Trainer, mit dem ich gearbeitet habe.",
+      "author": {
+        "name": "Michael Chen",
+        "title": "Software-Ingenieur, 30 lbs verloren"
+      }
+    },
+    "stats": {
+      "users": {
+        "value": "50K+",
+        "label": "Zufriedene Nutzer"
+      },
+      "rating": {
+        "value": "4.9",
+        "label": "App Store Bewertung"
+      },
+      "success": {
+        "value": "95%",
+        "label": "Erfolgsrate"
+      }
+    }
+  },
+  "faq": {
+    "title": "Häufig Gestellte Fragen",
+    "subtitle": "Alles was Sie wissen müssen",
+    "description": "Finden Sie Antworten auf häufige Fragen zu unserer KI-gestützten Fitness-Plattform",
+    "faqs": [
+      {
+        "question": "Wie funktioniert der KI-Coach?",
+        "answer": "Unser KI-Coach analysiert Ihr Fitness-Level, Ihre Ziele und Präferenzen, um personalisierte Trainingspläne zu erstellen. Er passt sich Ihrem Fortschritt an und bietet Echtzeit-Feedback während der Übungen."
+      },
+      {
+        "question": "Gibt es eine kostenlose Testversion?",
+        "answer": "Ja! Wir bieten eine 7-tägige kostenlose Testversion für alle neuen Nutzer. Sie können alle Premium-Funktionen ohne Verpflichtung ausprobieren."
+      },
+      {
+        "question": "Kann ich die App offline verwenden?",
+        "answer": "Ja, Sie können Trainingspläne herunterladen und die App offline verwenden. KI-Funktionen und Echtzeit-Analysen benötigen jedoch eine Internetverbindung."
+      },
+      {
+        "question": "Welche Geräte werden unterstützt?",
+        "answer": "Unsere App funktioniert auf iOS- und Android-Geräten. Wir haben auch eine Web-Version, die auf allen modernen Browsern läuft."
+      },
+      {
+        "question": "Wie genau ist die Formanalyse?",
+        "answer": "Unsere KI-Formanalyse ist 95% genau und verwendet fortschrittliche Computer-Vision, um Ihre Bewegungen zu verfolgen und Echtzeit-Feedback zu geben."
+      },
+      {
+        "question": "Kann ich mein Abonnement jederzeit kündigen?",
+        "answer": "Ja, Sie können Ihr Abonnement jederzeit kündigen. Sie behalten Zugang zu Premium-Funktionen bis zum Ende Ihres Abrechnungszeitraums."
+      },
+      {
+        "question": "Bieten Sie Ernährungsberatung an?",
+        "answer": "Ja! Unsere Pro- und Elite-Pläne enthalten personalisierte Ernährungsberatung mit maßgeschneiderten Ernährungsplänen für Ihre Fitness-Ziele."
+      },
+      {
+        "question": "Sind meine Daten sicher?",
+        "answer": "Absolut. Wir verwenden Unternehmens-Grade-Verschlüsselung und teilen niemals Ihre persönlichen Daten mit Dritten. Ihre Privatsphäre ist unsere Priorität."
+      }
+    ],
+    "contactTitle": "Haben Sie noch Fragen?",
+    "contactDescription": "Unser Support-Team ist da, um Ihnen zu helfen, das Beste aus Ihrer Fitness-Reise herauszuholen.",
+    "contactButton": "Support Kontaktieren"
+  },
+  "download": {
+    "title": {
+      "part1": "Bereit",
+      "part2": "Ihr Leben zu Verwandeln?"
+    },
+    "description": "Schließen Sie sich über 100.000 Nutzern an, die bereits ihre Körper und Geist mit unserem KI-gestützten Fitness-Coach transformiert haben. Beginnen Sie heute Ihre Reise!",
+    "freeTrial": "Starten Sie Ihre 7-tägige kostenlose Testversion",
+    "download": {
+      "ios": "Für iOS Herunterladen",
+      "android": "Für Android Herunterladen"
+    },
+    "stats": {
+      "users": "100K+ Nutzer",
+      "rating": "4.9★ Bewertung",
+      "app": "Beste App 2024",
+      "secure": "100% Sicher"
+    },
+    "features": {
+      "noCard": "Keine Kreditkarte Erforderlich",
+      "cancel": "Jederzeit Kündbar",
+      "fullAccess": "Vollzugriff",
+      "support": "24/7 Support"
+    }
+  },
+  "cta": {
+    "title": "Bereit, Ihr Fitness zu Transformieren?",
+    "subtitle": "Schließen Sie sich Tausenden Nutzern an, die bereits die Zukunft des Fitness erleben",
+    "button": "Kostenlose Testversion Starten"
+  },
+  "footer": {
+    "brandName": "Fitness Coach",
+    "description": "Folgen Sie uns für Fitness-Tipps und Erfolgsgeschichten",
+    "links": {
+      "company": "Unternehmen",
+      "privacy": "Datenschutzrichtlinie",
+      "terms": "Nutzungsbedingungen",
+      "support": "Support",
+      "about": "Über Uns"
+    },
+    "stats": {
+      "title": "Unser Einfluss",
+      "users": "Aktive Nutzer",
+      "workouts": "Abgeschlossene Workouts",
+      "success": "Erfolgsrate"
+    },
+    "copyright": "© 2024 KI Fitness Coach. Alle Rechte vorbehalten."
+  },
+  "admin": {
+    "sidebar": {
+      "title": "Admin Panel",
+      "dashboard": "Dashboard",
+      "users": "Benutzer",
+      "analytics": "Analytik",
+      "products": "Produkte",
+      "subscriptions": "Abonnements",
+      "messages": "Nachrichten",
+      "content": "Inhalt",
+      "settings": "Einstellungen",
+      "adminName": "Admin Benutzer",
+      "adminRole": "Administrator",
+      "notifications": "Benachrichtigungen",
+      "help": "Hilfe",
+      "logout": "Abmelden"
+    },
+    "header": {
+      "searchPlaceholder": "Suchen...",
+      "language": "Sprache",
+      "adminName": "Admin Benutzer",
+      "adminRole": "Administrator",
+      "myAccount": "Mein Konto",
+      "profile": "Profil",
+      "settings": "Einstellungen",
+      "logout": "Abmelden"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Willkommen zurück! Hier ist, was heute mit Ihrer Fitness-App passiert.",
+      "stats": {
+        "totalUsers": "Gesamtbenutzer",
+        "premiumSubscriptions": "Premium-Abonnements",
+        "monthlyRevenue": "Monatlicher Umsatz",
+        "retentionRate": "Bindungsrate"
+      },
+      "activities": {
+        "newUser": "Neuer Benutzer registriert",
+        "newSubscription": "Neues Premium-Abonnement",
+        "workoutCompleted": "Workout abgeschlossen",
+        "challengeStarted": "Herausforderung gestartet"
+      },
+      "features": {
+        "workouts": "Workouts",
+        "nutrition": "Ernährung",
+        "challenges": "Herausforderungen"
+      },
+      "recentActivity": "Letzte Aktivität",
+      "recentActivityDesc": "Neueste Aktivitäten in Ihrem System",
+      "topFeatures": "Meistgenutzte Funktionen",
+      "topFeaturesDesc": "Beliebteste Funktionen diesen Monat",
+      "viewAllActivity": "Alle Aktivitäten anzeigen",
+      "viewAllFeatures": "Alle Funktionen anzeigen",
+      "quickActions": "Schnellaktionen",
+      "quickActionsDesc": "Häufige administrative Aufgaben",
+      "actions": {
+        "manageUsers": "Benutzer verwalten",
+        "manageWorkouts": "Workouts verwalten",
+        "manageChallenges": "Herausforderungen verwalten",
+        "sendNotifications": "Benachrichtigungen senden"
+      }
+    },
+    "users": {
+      "title": "Benutzerverwaltung",
+      "subtitle": "Verwalten Sie Ihre Fitness-App-Benutzer, Abonnements und Berechtigungen",
+      "searchPlaceholder": "Benutzer suchen...",
+      "filterByStatus": "Nach Status filtern",
+      "allUsers": "Alle Benutzer",
+      "premiumUsers": "Premium-Benutzer",
+      "freeUsers": "Kostenlose Benutzer",
+      "bannedUsers": "Gesperrte Benutzer",
+      "exportData": "Daten exportieren",
+      "lastActive": "Zuletzt aktiv",
+      "subscription": "Abonnement",
+      "actions": "Aktionen",
+      "viewDetails": "Details anzeigen",
+      "editUser": "Benutzer bearbeiten",
+      "upgradeToPremium": "Auf Premium upgraden",
+      "downgradeToFree": "Auf kostenlos downgraden",
+      "banUser": "Benutzer sperren",
+      "unbanUser": "Benutzer entsperren",
+      "previous": "Vorherige",
+      "next": "Nächste"
+    },
+    "workouts": {
+      "title": "Workout-Verwaltung",
+      "subtitle": "Erstellen und verwalten Sie Workout-Routinen, Kategorien und KI-Empfehlungen",
+      "searchPlaceholder": "Workouts suchen...",
+      "filterByCategory": "Nach Kategorie filtern",
+      "filterByLevel": "Nach Level filtern",
+      "allCategories": "Alle Kategorien",
+      "allLevels": "Alle Level",
+      "cardio": "Cardio",
+      "strength": "Kraft",
+      "flexibility": "Flexibilität",
+      "beginner": "Anfänger",
+      "intermediate": "Fortgeschritten",
+      "advanced": "Experte",
+      "addWorkout": "Workout hinzufügen",
+      "actions": "Aktionen",
+      "viewDetails": "Details anzeigen",
+      "editWorkout": "Workout bearbeiten",
+      "previewVideo": "Video ansehen",
+      "deleteWorkout": "Workout löschen",
+      "categories": "Workout-Kategorien",
+      "categoriesDesc": "Workout-Kategorien und deren Einstellungen verwalten"
+    },
+    "nutrition": {
+      "title": "Ernährungsverwaltung",
+      "subtitle": "Verwalten Sie Rezepte, Ernährungspläne und Ernährungsinhalte",
+      "searchPlaceholder": "Rezepte suchen...",
+      "filterByCategory": "Nach Kategorie filtern",
+      "allCategories": "Alle Kategorien",
+      "breakfast": "Frühstück",
+      "lunch": "Mittagessen",
+      "dinner": "Abendessen",
+      "snack": "Snack",
+      "addRecipe": "Rezept hinzufügen",
+      "recipes": "Rezepte",
+      "mealPlans": "Ernährungspläne",
+      "actions": "Aktionen",
+      "viewDetails": "Details anzeigen",
+      "editRecipe": "Rezept bearbeiten",
+      "deleteRecipe": "Rezept löschen",
+      "viewPlan": "Plan anzeigen",
+      "editPlan": "Plan bearbeiten",
+      "deletePlan": "Plan löschen",
+      "categories": "Rezept-Kategorien",
+      "categoriesDesc": "Rezept-Kategorien und Ernährungsinformationen verwalten"
+    },
+    "challenges": {
+      "title": "Herausforderungen & Gamification",
+      "subtitle": "Erstellen und verwalten Sie Fitness-Herausforderungen, Abzeichen und Bestenlisten",
+      "searchPlaceholder": "Herausforderungen suchen...",
+      "filterByStatus": "Nach Status filtern",
+      "allStatuses": "Alle Status",
+      "active": "Aktiv",
+      "upcoming": "Bevorstehend",
+      "completed": "Abgeschlossen",
+      "createChallenge": "Herausforderung erstellen",
+      "challenges": "Herausforderungen",
+      "badges": "Abzeichen",
+      "leaderboard": "Bestenliste",
+      "actions": "Aktionen",
+      "viewDetails": "Details anzeigen",
+      "editChallenge": "Herausforderung bearbeiten",
+      "pauseChallenge": "Herausforderung pausieren",
+      "startChallenge": "Herausforderung starten",
+      "deleteChallenge": "Herausforderung löschen",
+      "leaderboardDesc": "Top-Performer in Herausforderungen"
+    },
+    "content": {
+      "title": "Content-Management",
+      "subtitle": "Verwalten Sie Blog-Posts, KI-Einstellungen und Mediathek",
+      "searchPlaceholder": "Inhalt suchen...",
+      "filterByType": "Nach Typ filtern",
+      "allTypes": "Alle Typen",
+      "fitness": "Fitness",
+      "nutrition": "Ernährung",
+      "wellness": "Wellness",
+      "createPost": "Post erstellen",
+      "blog": "Blog",
+      "aiSettings": "KI-Einstellungen",
+      "media": "Medien",
+      "actions": "Aktionen",
+      "viewPost": "Post anzeigen",
+      "editPost": "Post bearbeiten",
+      "viewAnalytics": "Analytik anzeigen",
+      "deletePost": "Post löschen",
+      "mediaLibrary": "Mediathek",
+      "mediaLibraryDesc": "Verwalten Sie Ihre Mediendateien und Assets"
+    },
+    "notifications": {
+      "title": "Benachrichtigungen",
+      "subtitle": "Verwalten Sie Push-Benachrichtigungen und Benutzer-Targeting",
+      "searchPlaceholder": "Kampagnen suchen...",
+      "filterByStatus": "Nach Status filtern",
+      "allStatuses": "Alle Status",
+      "sent": "Gesendet",
+      "scheduled": "Geplant",
+      "draft": "Entwurf",
+      "createCampaign": "Kampagne erstellen",
+      "campaigns": "Kampagnen",
+      "scheduled": "Geplant",
+      "segments": "Segmente",
+      "actions": "Aktionen",
+      "viewDetails": "Details anzeigen",
+      "editCampaign": "Kampagne bearbeiten",
+      "sendNow": "Jetzt senden",
+      "deleteCampaign": "Kampagne löschen",
+      "editSchedule": "Zeitplan bearbeiten",
+      "cancelSchedule": "Zeitplan stornieren",
+      "editSegment": "Segment bearbeiten",
+      "viewUsers": "Benutzer anzeigen",
+      "deleteSegment": "Segment löschen"
+    },
+    "subscriptions": {
+      "title": "Abonnements & Preise",
+      "subtitle": "Verwalten Sie Abonnementpläne, Preise und Plattform-Integrationen",
+      "searchPlaceholder": "Pläne suchen...",
+      "filterByStatus": "Nach Status filtern",
+      "allStatuses": "Alle Status",
+      "active": "Aktiv",
+      "inactive": "Inaktiv",
+      "createPlan": "Plan erstellen",
+      "plans": "Pläne",
+      "revenue": "Umsatz",
+      "integrations": "Integrationen",
+      "actions": "Aktionen",
+      "viewDetails": "Details anzeigen",
+      "viewSubscribers": "Abonnenten anzeigen",
+      "viewAnalytics": "Analytik anzeigen",
+      "deletePlan": "Plan löschen",
+      "configure": "Konfigurieren",
+      "syncNow": "Jetzt synchronisieren"
+    },
+    "settings": {
+      "title": "Einstellungen",
+      "subtitle": "Verwalten Sie App-Einstellungen, Admin-Benutzer und Systemkonfiguration",
+      "saveChanges": "Änderungen speichern",
+      "general": "Allgemein",
+      "admins": "Admins",
+      "apiKeys": "API-Schlüssel",
+      "legal": "Rechtliches",
+      "appSettings": "App-Einstellungen",
+      "appSettingsDesc": "Allgemeine Anwendungseinstellungen konfigurieren",
+      "appName": "App-Name",
+      "defaultLanguage": "Standardsprache",
+      "defaultTheme": "Standard-Theme",
+      "timezone": "Zeitzone",
+      "featureToggles": "Feature-Toggles",
+      "featureTogglesDesc": "App-Features aktivieren oder deaktivieren",
+      "adminUsers": "Admin-Benutzer",
+      "addAdmin": "Admin hinzufügen",
+      "actions": "Aktionen",
+      "viewDetails": "Details anzeigen",
+      "editPermissions": "Berechtigungen bearbeiten",
+      "removeAdmin": "Admin entfernen",
+      "addApiKey": "API-Schlüssel hinzufügen",
+      "viewKey": "Schlüssel anzeigen",
+      "deleteKey": "Schlüssel löschen",
+      "legalDocuments": "Rechtsdokumente",
+      "legalDocumentsDesc": "Datenschutzrichtlinie, Nutzungsbedingungen und andere Rechtsdokumente verwalten",
+      "systemStatus": "Systemstatus",
+      "systemStatusDesc": "Systemgesundheit und Service-Status überwachen"
+    },
+    "analytics": {
+      "title": "Analytik",
+      "subtitle": "Verfolgen Sie Benutzerverhalten, Engagement und App-Performance",
+      "overview": "Übersicht",
+      "users": "Benutzer",
+      "features": "Features",
+      "funnel": "Funnel",
+      "deviceStats": "Gerätestatistiken",
+      "deviceStatsDesc": "Benutzerverteilung über Plattformen",
+      "userRetention": "Benutzerbindung",
+      "userRetentionDesc": "Verfolgen Sie, wie Benutzer über die Zeit zurückkehren",
+      "featureUsage": "Feature-Nutzung",
+      "featureUsageDesc": "Beliebteste App-Features",
+      "conversionFunnel": "Konversions-Funnel",
+      "conversionFunnelDesc": "Verfolgen Sie die Benutzerreise vom Download zum Premium"
+    }
+  }
+}

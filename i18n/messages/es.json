@@ -1,0 +1,580 @@
+{
+  "header": {
+    "brandName": "Entrenador Fitness",
+    "tagline": "Impulsado por IA",
+    "features": "Características",
+    "howItWorks": "Cómo funciona",
+    "successStories": "Historias de éxito",
+    "testimonials": "Testimonios",
+    "pricing": "Precios",
+    "faq": "Preguntas frecuentes"
+  },
+  "nav": {
+    "home": "Inicio",
+    "features": "Características",
+    "pricing": "Precios",
+    "about": "Acerca de",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "titleLine1": "Tu Entrenador",
+    "titleLine2": "Fitness Personal",
+    "titleLine3": "Impulsado por IA",
+    "subtitle": "Transforma tu cuerpo y mente con entrenamientos personalizados, planes de nutrición y coaching en tiempo real impulsado por inteligencia artificial avanzada.",
+    "cta": "Comienza Tu Viaje",
+    "ctaSecondary": "Ver Demo",
+    "badge": "Impulsado por IA",
+    "rating": "4.9/5 Calificación",
+    "downloads": "50K+ Descargas",
+    "users": "Únete a 50,000+ usuarios",
+    "mockupGreeting": "¡Buenos días!",
+    "mockupSubtitle": "¿Listo para tu entrenamiento?",
+    "mockupProgress": "Progreso de Hoy",
+    "mockupCalories": "Calorías",
+    "mockupWorkout": "Entrenamiento",
+    "mockupSteps": "Pasos",
+    "mockupQuickStart": "Inicio Rápido",
+    "mockupWorkoutBtn": "Entrenamiento",
+    "mockupAICoach": "Entrenador IA",
+    "mockupChat": "Chat"
+  },
+  "features": {
+    "title": "¿Por Qué Elegir AI Fitness?",
+    "subtitle": "Experimenta el futuro del fitness con nuestra tecnología de IA de vanguardia",
+    "personalized": {
+      "title": "Entrenamientos Personalizados",
+      "description": "La IA crea planes de entrenamiento personalizados basados en tus objetivos, nivel de fitness y preferencias."
+    },
+    "formAnalysis": {
+      "title": "Análisis de Forma en Tiempo Real",
+      "description": "Obtén retroalimentación instantánea sobre tu forma de ejercicio usando tecnología de visión por computadora."
+    },
+    "progress": {
+      "title": "Seguimiento Inteligente del Progreso",
+      "description": "Rastrea tu viaje de fitness con análisis e insights inteligentes."
+    },
+    "nutrition": {
+      "title": "Coach de Nutrición IA",
+      "description": "Obtén planes de comidas personalizados y consejos de nutrición adaptados a tus objetivos."
+    },
+    "community": {
+      "title": "Comunidad Global",
+      "description": "Conéctate con entusiastas del fitness de todo el mundo y comparte tus logros."
+    },
+    "mobile": {
+      "title": "Mobile First",
+      "description": "Accede a tus entrenamientos en cualquier lugar con nuestra aplicación móvil responsiva."
+    },
+    "availability": {
+      "title": "Disponibilidad 24/7",
+      "description": "Tu entrenador IA está siempre disponible cuando necesites motivación o orientación."
+    },
+    "achievements": {
+      "title": "Sistema de Logros",
+      "description": "Gana insignias y recompensas mientras alcanzas hitos en tu viaje de fitness."
+    },
+    "cta": "Explorar Todas las Características"
+  },
+  "howItWorks": {
+    "title": "Cómo Funciona",
+    "subtitle": "Funciona",
+    "description": "Comience en solo 3 pasos simples y transforme su viaje de fitness con IA",
+    "step1": {
+      "title": "Escanear y Analizar",
+      "description": "Tome un escaneo corporal rápido usando la cámara de su teléfono. Nuestra IA analiza su postura, composición corporal y nivel de fitness.",
+      "features": "Análisis corporal 3D, Evaluación de postura, Detección de nivel de fitness, Identificación de objetivos",
+      "stepText": "Paso 1 de 3"
+    },
+    "step2": {
+      "title": "IA Crea Su Plan",
+      "description": "Nuestra IA avanzada crea un plan de entrenamiento y nutrición personalizado adaptado específicamente a su cuerpo y objetivos.",
+      "features": "Rutinas de entrenamiento personalizadas, Planes de comidas personalizados, Seguimiento de progreso, Programación adaptativa",
+      "stepText": "Paso 2 de 3"
+    },
+    "step3": {
+      "title": "Entrenar y Transformar",
+      "description": "Siga la guía de su entrenador IA con correcciones de forma en tiempo real y motivación para lograr sus objetivos de fitness.",
+      "features": "Entrenamiento en tiempo real, Correcciones de forma, Monitoreo de progreso, Recompensas de logros",
+      "stepText": "Paso 3 de 3"
+    },
+    "cta": "Comience Su Transformación"
+  },
+  "successStories": {
+    "title": "Historias de Éxito",
+    "subtitle": "Reales",
+    "description": "Vea cómo nuestro entrenador fitness IA ha transformado vidas en todo el mundo",
+    "achievementsTitle": "Logros Clave",
+    "before": "Antes",
+    "after": "Después",
+    "beforeDescription": "Luchaba con la consistencia y motivación",
+    "afterDescription": "Ahora corre maratones y se siente increíble",
+    "story": {
+      "name": "Jessica Martinez",
+      "title": "Ejecutiva de Marketing, 28",
+      "quote": "El entrenador IA entendió mi horario ocupado y creó entrenamientos que realmente encajaban en mi vida. ¡Nunca he estado tan fuerte y segura!",
+      "stats": {
+        "weight": {
+          "value": "25 lbs",
+          "label": "Peso Perdido"
+        },
+        "muscle": {
+          "value": "8 lbs",
+          "label": "Músculo Ganado"
+        },
+        "duration": {
+          "value": "6 meses",
+          "label": "Duración"
+        }
+      },
+      "achievements": "Perdió 25 lbs, Ganó 8 lbs de músculo, Completó el primer maratón, Mejoró la calidad del sueño"
+    },
+    "cta": "Comience Su Historia de Éxito"
+  },
+  "testimonials": {
+    "title": "Testimonios",
+    "subtitle": "Lo Que Nuestros",
+    "description": "Únase a miles de usuarios satisfechos que han transformado sus vidas con nuestro entrenador fitness IA",
+    "testimonial": {
+      "quote": "Como alguien que trabaja largas horas, los entrenamientos rápidos de 20 minutos son perfectos. La IA sabe exactamente lo que necesito y cuándo lo necesito. ¡La mejor inversión fitness de la historia!",
+      "author": {
+        "name": "Mike Chen",
+        "title": "Desarrollador de Software"
+      }
+    },
+    "stats": {
+      "users": {
+        "value": "50K+",
+        "label": "Usuarios Activos"
+      },
+      "rating": {
+        "value": "4.9★",
+        "label": "Calificación App Store"
+      },
+      "success": {
+        "value": "95%",
+        "label": "Tasa de Éxito"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Elige Tu Plan",
+    "subtitle": "Comienza tu transformación fitness hoy",
+    "description": "Selecciona el plan perfecto para tu viaje fitness. Todos los planes incluyen nuestras funciones IA principales con diferentes niveles de personalización y soporte.",
+    "monthly": "Mensual",
+    "annual": "Anual",
+    "save40": "Ahorra 40%",
+    "mostPopular": "Más Popular",
+    "guarantee": "Garantía de Reembolso de 30 Días",
+    "testimonial": "He probado muchas aplicaciones fitness, pero esta realmente funciona. El entrenador IA es como tener un entrenador personal 24/7.",
+    "plans": {
+      "free": {
+        "name": "Gratis",
+        "description": "Perfecto para principiantes",
+        "price": "€0",
+        "period": "/mes",
+        "buttonText": "Comenzar",
+        "features": "Planes de entrenamiento básicos,Seguimiento del progreso,Acceso a la comunidad,Aplicación móvil",
+        "originalPrice": null,
+        "savings": null
+      },
+      "pro": {
+        "name": "Pro",
+        "description": "Elección más popular",
+        "price": "€19",
+        "period": "/mes",
+        "buttonText": "Ir a Pro",
+        "features": "Entrenamientos impulsados por IA,Análisis de forma,Coaching nutricional,Análisis avanzados,Soporte prioritario",
+        "originalPrice": "€29",
+        "savings": "Ahorra €10"
+      },
+      "elite": {
+        "name": "Elite",
+        "description": "Para atletas serios",
+        "price": "€39",
+        "period": "/mes",
+        "buttonText": "Ir a Premium",
+        "features": "Todo en Pro,IA entrenador personal,Planes de comidas personalizados,Llamadas de coaching 1-a-1,Comunidad premium",
+        "originalPrice": "€59",
+        "savings": "Ahorra €20"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Lo Que Dicen Nuestros Usuarios",
+    "subtitle": "Únete a miles de usuarios satisfechos que transformaron su fitness con IA",
+    "description": "Historias reales de personas reales que alcanzaron sus objetivos de fitness con nuestra plataforma impulsada por IA",
+    "testimonial": {
+      "quote": "Esta aplicación cambió completamente mi enfoque del fitness. El entrenador IA entiende mi cuerpo mejor que cualquier entrenador con el que haya trabajado.",
+      "author": {
+        "name": "Michael Chen",
+        "title": "Ingeniero de Software, Perdió 30 lbs"
+      }
+    },
+    "stats": {
+      "users": {
+        "value": "50K+",
+        "label": "Usuarios Felices"
+      },
+      "rating": {
+        "value": "4.9",
+        "label": "Calificación App Store"
+      },
+      "success": {
+        "value": "95%",
+        "label": "Tasa de Éxito"
+      }
+    }
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Todo lo que necesitas saber",
+    "description": "Encuentra respuestas a preguntas comunes sobre nuestra plataforma fitness impulsada por IA",
+    "faqs": [
+      {
+        "question": "¿Cómo funciona el entrenador IA?",
+        "answer": "Nuestro entrenador IA analiza tu nivel de fitness, objetivos y preferencias para crear planes de entrenamiento personalizados. Se adapta a tu progreso y proporciona retroalimentación en tiempo real durante los ejercicios."
+      },
+      {
+        "question": "¿Hay una prueba gratuita disponible?",
+        "answer": "¡Sí! Ofrecemos una prueba gratuita de 7 días para todos los nuevos usuarios. Puedes experimentar todas las funciones premium sin compromiso."
+      },
+      {
+        "question": "¿Puedo usar la aplicación sin conexión?",
+        "answer": "Sí, puedes descargar planes de entrenamiento y usar la aplicación sin conexión. Sin embargo, las funciones IA y el análisis en tiempo real requieren conexión a internet."
+      },
+      {
+        "question": "¿Qué dispositivos son compatibles?",
+        "answer": "Nuestra aplicación funciona en dispositivos iOS y Android. También tenemos una versión web que funciona en todos los navegadores modernos."
+      },
+      {
+        "question": "¿Qué tan precisa es el análisis de forma?",
+        "answer": "Nuestro análisis de forma IA es 95% preciso y utiliza visión por computadora avanzada para rastrear tus movimientos y proporcionar retroalimentación en tiempo real."
+      },
+      {
+        "question": "¿Puedo cancelar mi suscripción en cualquier momento?",
+        "answer": "Sí, puedes cancelar tu suscripción en cualquier momento. Continuarás teniendo acceso a las funciones premium hasta el final de tu período de facturación."
+      },
+      {
+        "question": "¿Ofrecen orientación nutricional?",
+        "answer": "¡Sí! Nuestros planes Pro y Elite incluyen coaching nutricional personalizado con planes de comida adaptados a tus objetivos fitness."
+      },
+      {
+        "question": "¿Mis datos están seguros?",
+        "answer": "Absolutamente. Utilizamos encriptación de nivel empresarial y nunca compartimos tus datos personales con terceros. Tu privacidad es nuestra prioridad."
+      }
+    ],
+    "contactTitle": "¿Aún tienes preguntas?",
+    "contactDescription": "Nuestro equipo de soporte está aquí para ayudarte a aprovechar al máximo tu viaje fitness.",
+    "contactButton": "Contactar Soporte"
+  },
+  "download": {
+    "title": {
+      "part1": "¿Listo para",
+      "part2": "Transformar Tu Vida?"
+    },
+    "description": "Únete a más de 100,000 usuarios que ya han transformado sus cuerpos y mentes con nuestro entrenador fitness impulsado por IA. ¡Comienza tu viaje hoy!",
+    "freeTrial": "Comienza tu prueba gratuita de 7 días",
+    "download": {
+      "ios": "Descargar para iOS",
+      "android": "Descargar para Android"
+    },
+    "stats": {
+      "users": "100K+ Usuarios",
+      "rating": "Calificación 4.9★",
+      "app": "Mejor App 2024",
+      "secure": "100% Seguro"
+    },
+    "features": {
+      "noCard": "No Se Requiere Tarjeta de Crédito",
+      "cancel": "Cancela en Cualquier Momento",
+      "fullAccess": "Acceso Completo",
+      "support": "Soporte 24/7"
+    }
+  },
+  "cta": {
+    "title": "¿Listo para Transformar Tu Fitness?",
+    "subtitle": "Únete a miles de usuarios que ya están experimentando el futuro del fitness",
+    "button": "Comenzar Prueba Gratuita"
+  },
+  "footer": {
+    "brandName": "Entrenador Fitness",
+    "description": "Síguenos para consejos de fitness e historias de éxito",
+    "links": {
+      "company": "Empresa",
+      "privacy": "Política de Privacidad",
+      "terms": "Términos de Servicio",
+      "support": "Soporte",
+      "about": "Acerca de Nosotros"
+    },
+    "stats": {
+      "title": "Nuestro Impacto",
+      "users": "Usuarios Activos",
+      "workouts": "Entrenamientos Completados",
+      "success": "Tasa de Éxito"
+    },
+    "copyright": "© 2024 Entrenador Fitness IA. Todos los derechos reservados."
+  },
+  "admin": {
+    "sidebar": {
+      "title": "Panel de Admin",
+      "dashboard": "Panel de Control",
+      "users": "Usuarios",
+      "analytics": "Analíticas",
+      "products": "Productos",
+      "subscriptions": "Suscripciones",
+      "messages": "Mensajes",
+      "content": "Contenido",
+      "settings": "Configuración",
+      "adminName": "Usuario Admin",
+      "adminRole": "Administrador",
+      "notifications": "Notificaciones",
+      "help": "Ayuda",
+      "logout": "Cerrar Sesión"
+    },
+    "header": {
+      "searchPlaceholder": "Buscar...",
+      "language": "Idioma",
+      "adminName": "Usuario Admin",
+      "adminRole": "Administrador",
+      "myAccount": "Mi Cuenta",
+      "profile": "Perfil",
+      "settings": "Configuración",
+      "logout": "Cerrar Sesión"
+    },
+    "dashboard": {
+      "title": "Panel de Control",
+      "subtitle": "¡Bienvenido de vuelta! Aquí está lo que está pasando con tu aplicación fitness hoy.",
+      "stats": {
+        "totalUsers": "Usuarios Totales",
+        "premiumSubscriptions": "Suscripciones Premium",
+        "monthlyRevenue": "Ingresos Mensuales",
+        "retentionRate": "Tasa de Retención"
+      },
+      "activities": {
+        "newUser": "Nuevo usuario registrado",
+        "newSubscription": "Nueva suscripción premium",
+        "workoutCompleted": "Entrenamiento completado",
+        "challengeStarted": "Desafío iniciado"
+      },
+      "features": {
+        "workouts": "Entrenamientos",
+        "nutrition": "Nutrición",
+        "challenges": "Desafíos"
+      },
+      "recentActivity": "Actividad Reciente",
+      "recentActivityDesc": "Últimas actividades en tu sistema",
+      "topFeatures": "Características Más Usadas",
+      "topFeaturesDesc": "Características más populares este mes",
+      "viewAllActivity": "Ver Toda la Actividad",
+      "viewAllFeatures": "Ver Todas las Características",
+      "quickActions": "Acciones Rápidas",
+      "quickActionsDesc": "Tareas administrativas comunes",
+      "actions": {
+        "manageUsers": "Gestionar Usuarios",
+        "manageWorkouts": "Gestionar Entrenamientos",
+        "manageChallenges": "Gestionar Desafíos",
+        "sendNotifications": "Enviar Notificaciones"
+      }
+    },
+    "users": {
+      "title": "Gestión de Usuarios",
+      "subtitle": "Gestiona los usuarios de tu aplicación fitness, suscripciones y permisos",
+      "searchPlaceholder": "Buscar usuarios...",
+      "filterByStatus": "Filtrar por estado",
+      "allUsers": "Todos los Usuarios",
+      "premiumUsers": "Usuarios Premium",
+      "freeUsers": "Usuarios Gratuitos",
+      "bannedUsers": "Usuarios Baneados",
+      "exportData": "Exportar Datos",
+      "lastActive": "Último activo",
+      "subscription": "Suscripción",
+      "actions": "Acciones",
+      "viewDetails": "Ver Detalles",
+      "editUser": "Editar Usuario",
+      "upgradeToPremium": "Actualizar a Premium",
+      "downgradeToFree": "Degradar a Gratuito",
+      "banUser": "Banear Usuario",
+      "unbanUser": "Desbanear Usuario",
+      "previous": "Anterior",
+      "next": "Siguiente"
+    },
+    "workouts": {
+      "title": "Gestión de Entrenamientos",
+      "subtitle": "Crea y gestiona rutinas de entrenamiento, categorías y recomendaciones de IA",
+      "searchPlaceholder": "Buscar entrenamientos...",
+      "filterByCategory": "Filtrar por categoría",
+      "filterByLevel": "Filtrar por nivel",
+      "allCategories": "Todas las Categorías",
+      "allLevels": "Todos los Niveles",
+      "cardio": "Cardio",
+      "strength": "Fuerza",
+      "flexibility": "Flexibilidad",
+      "beginner": "Principiante",
+      "intermediate": "Intermedio",
+      "advanced": "Avanzado",
+      "addWorkout": "Agregar Entrenamiento",
+      "actions": "Acciones",
+      "viewDetails": "Ver Detalles",
+      "editWorkout": "Editar Entrenamiento",
+      "previewVideo": "Vista Previa del Video",
+      "deleteWorkout": "Eliminar Entrenamiento",
+      "categories": "Categorías de Entrenamiento",
+      "categoriesDesc": "Gestiona las categorías de entrenamiento y sus configuraciones"
+    },
+    "nutrition": {
+      "title": "Gestión de Nutrición",
+      "subtitle": "Gestiona recetas, planes de comidas y contenido nutricional",
+      "searchPlaceholder": "Buscar recetas...",
+      "filterByCategory": "Filtrar por categoría",
+      "allCategories": "Todas las Categorías",
+      "breakfast": "Desayuno",
+      "lunch": "Almuerzo",
+      "dinner": "Cena",
+      "snack": "Snack",
+      "addRecipe": "Agregar Receta",
+      "recipes": "Recetas",
+      "mealPlans": "Planes de Comidas",
+      "actions": "Acciones",
+      "viewDetails": "Ver Detalles",
+      "editRecipe": "Editar Receta",
+      "deleteRecipe": "Eliminar Receta",
+      "viewPlan": "Ver Plan",
+      "editPlan": "Editar Plan",
+      "deletePlan": "Eliminar Plan",
+      "categories": "Categorías de Recetas",
+      "categoriesDesc": "Gestiona las categorías de recetas y la información nutricional"
+    },
+    "challenges": {
+      "title": "Desafíos y Gamificación",
+      "subtitle": "Crea y gestiona desafíos de fitness, insignias y tablas de clasificación",
+      "searchPlaceholder": "Buscar desafíos...",
+      "filterByStatus": "Filtrar por estado",
+      "allStatuses": "Todos los Estados",
+      "active": "Activo",
+      "upcoming": "Próximo",
+      "completed": "Completado",
+      "createChallenge": "Crear Desafío",
+      "challenges": "Desafíos",
+      "badges": "Insignias",
+      "leaderboard": "Tabla de Clasificación",
+      "actions": "Acciones",
+      "viewDetails": "Ver Detalles",
+      "editChallenge": "Editar Desafío",
+      "pauseChallenge": "Pausar Desafío",
+      "startChallenge": "Iniciar Desafío",
+      "deleteChallenge": "Eliminar Desafío",
+      "leaderboardDesc": "Usuarios con mejor rendimiento en desafíos"
+    },
+    "content": {
+      "title": "Gestión de Contenido",
+      "subtitle": "Gestiona publicaciones de blog, configuraciones de IA y biblioteca de medios",
+      "searchPlaceholder": "Buscar contenido...",
+      "filterByType": "Filtrar por tipo",
+      "allTypes": "Todos los Tipos",
+      "fitness": "Fitness",
+      "nutrition": "Nutrición",
+      "wellness": "Bienestar",
+      "createPost": "Crear Publicación",
+      "blog": "Blog",
+      "aiSettings": "Configuraciones de IA",
+      "media": "Medios",
+      "actions": "Acciones",
+      "viewPost": "Ver Publicación",
+      "editPost": "Editar Publicación",
+      "viewAnalytics": "Ver Analíticas",
+      "deletePost": "Eliminar Publicación",
+      "mediaLibrary": "Biblioteca de Medios",
+      "mediaLibraryDesc": "Gestiona tus archivos de medios y recursos"
+    },
+    "notifications": {
+      "title": "Notificaciones",
+      "subtitle": "Gestiona notificaciones push y segmentación de usuarios",
+      "searchPlaceholder": "Buscar campañas...",
+      "filterByStatus": "Filtrar por estado",
+      "allStatuses": "Todos los Estados",
+      "sent": "Enviado",
+      "scheduled": "Programado",
+      "draft": "Borrador",
+      "createCampaign": "Crear Campaña",
+      "campaigns": "Campañas",
+      "scheduled": "Programado",
+      "segments": "Segmentos",
+      "actions": "Acciones",
+      "viewDetails": "Ver Detalles",
+      "editCampaign": "Editar Campaña",
+      "sendNow": "Enviar Ahora",
+      "deleteCampaign": "Eliminar Campaña",
+      "editSchedule": "Editar Programación",
+      "cancelSchedule": "Cancelar Programación",
+      "editSegment": "Editar Segmento",
+      "viewUsers": "Ver Usuarios",
+      "deleteSegment": "Eliminar Segmento"
+    },
+    "subscriptions": {
+      "title": "Suscripciones y Precios",
+      "subtitle": "Gestiona planes de suscripción, precios e integraciones de plataforma",
+      "searchPlaceholder": "Buscar planes...",
+      "filterByStatus": "Filtrar por estado",
+      "allStatuses": "Todos los Estados",
+      "active": "Activo",
+      "inactive": "Inactivo",
+      "createPlan": "Crear Plan",
+      "plans": "Planes",
+      "revenue": "Ingresos",
+      "integrations": "Integraciones",
+      "actions": "Acciones",
+      "viewDetails": "Ver Detalles",
+      "viewSubscribers": "Ver Suscriptores",
+      "viewAnalytics": "Ver Analíticas",
+      "deletePlan": "Eliminar Plan",
+      "configure": "Configurar",
+      "syncNow": "Sincronizar Ahora"
+    },
+    "settings": {
+      "title": "Configuración",
+      "subtitle": "Gestiona configuraciones de la aplicación, usuarios administradores y configuración del sistema",
+      "saveChanges": "Guardar Cambios",
+      "general": "General",
+      "admins": "Administradores",
+      "apiKeys": "Claves API",
+      "legal": "Legal",
+      "appSettings": "Configuraciones de la Aplicación",
+      "appSettingsDesc": "Configura las configuraciones generales de la aplicación",
+      "appName": "Nombre de la Aplicación",
+      "defaultLanguage": "Idioma Predeterminado",
+      "defaultTheme": "Tema Predeterminado",
+      "timezone": "Zona Horaria",
+      "featureToggles": "Interruptores de Características",
+      "featureTogglesDesc": "Habilitar o deshabilitar características de la aplicación",
+      "adminUsers": "Usuarios Administradores",
+      "addAdmin": "Agregar Administrador",
+      "actions": "Acciones",
+      "viewDetails": "Ver Detalles",
+      "editPermissions": "Editar Permisos",
+      "removeAdmin": "Eliminar Administrador",
+      "addApiKey": "Agregar Clave API",
+      "viewKey": "Ver Clave",
+      "deleteKey": "Eliminar Clave",
+      "legalDocuments": "Documentos Legales",
+      "legalDocumentsDesc": "Gestiona política de privacidad, términos de servicio y otros documentos legales",
+      "systemStatus": "Estado del Sistema",
+      "systemStatusDesc": "Monitorea la salud del sistema y el estado del servicio"
+    },
+    "analytics": {
+      "title": "Analíticas",
+      "subtitle": "Rastrea el comportamiento del usuario, engagement y rendimiento de la aplicación",
+      "overview": "Resumen",
+      "users": "Usuarios",
+      "features": "Características",
+      "funnel": "Embudo",
+      "deviceStats": "Estadísticas de Dispositivos",
+      "deviceStatsDesc": "Distribución de usuarios entre plataformas",
+      "userRetention": "Retención de Usuarios",
+      "userRetentionDesc": "Rastrea cómo los usuarios regresan a lo largo del tiempo",
+      "featureUsage": "Uso de Características",
+      "featureUsageDesc": "Características más populares de la aplicación",
+      "conversionFunnel": "Embudo de Conversión",
+      "conversionFunnelDesc": "Rastrea el viaje del usuario desde la descarga hasta premium"
+    }
+  }
+}

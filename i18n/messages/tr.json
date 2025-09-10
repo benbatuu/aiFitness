@@ -1,0 +1,581 @@
+{
+  "header": {
+    "brandName": "Fitness Koçu",
+    "tagline": "AI Destekli",
+    "features": "Özellikler",
+    "howItWorks": "Nasıl Çalışır",
+    "successStories": "Başarı Hikayeleri",
+    "testimonials": "Görüşler",
+    "pricing": "Fiyatlandırma",
+    "faq": "SSS"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "features": "Özellikler",
+    "pricing": "Fiyatlandırma",
+    "about": "Hakkımızda",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "titleLine1": "AI Destekli",
+    "titleLine2": "Kişisel Fitness",
+    "titleLine3": "Koçunuz",
+    "subtitle": "Kişiselleştirilmiş antrenman planları, beslenme planları ve gelişmiş yapay zeka ile desteklenen gerçek zamanlı koçluk ile vücudunuzu ve zihninizi dönüştürün.",
+    "cta": "Yolculuğunuza Başlayın",
+    "ctaSecondary": "Demo İzle",
+    "badge": "AI Destekli",
+    "rating": "4.9/5 Puan",
+    "downloads": "50K+ İndirme",
+    "users": "50,000+ kullanıcıya katılın",
+    "mockupGreeting": "Günaydın!",
+    "mockupSubtitle": "Antrenmanınız için hazır mısınız?",
+    "mockupProgress": "Bugünkü İlerleme",
+    "mockupCalories": "Kalori",
+    "mockupWorkout": "Antrenman",
+    "mockupSteps": "Adım",
+    "mockupQuickStart": "Hızlı Başlangıç",
+    "mockupWorkoutBtn": "Antrenman",
+    "mockupAICoach": "AI Koç",
+    "mockupChat": "Sohbet"
+  },
+  "features": {
+    "title": "Neden AI Fitness?",
+    "subtitle": "En son teknoloji AI teknolojimizle fitness'ın geleceğini deneyimleyin",
+    "personalized": {
+      "title": "Kişiselleştirilmiş Antrenmanlar",
+      "description": "AI, hedefleriniz, fitness seviyeniz ve tercihlerinize göre özel antrenman planları oluşturur."
+    },
+    "formAnalysis": {
+      "title": "Gerçek Zamanlı Form Analizi",
+      "description": "Bilgisayar görü teknolojisi kullanarak egzersiz formunuz hakkında anında geri bildirim alın."
+    },
+    "progress": {
+      "title": "Akıllı İlerleme Takibi",
+      "description": "Akıllı analitik ve içgörülerle fitness yolculuğunuzu takip edin."
+    },
+    "nutrition": {
+      "title": "AI Beslenme Koçu",
+      "description": "Hedeflerinize uygun kişiselleştirilmiş yemek planları ve beslenme tavsiyeleri alın."
+    },
+    "community": {
+      "title": "Küresel Topluluk",
+      "description": "Dünya çapında fitness tutkunlarıyla bağlantı kurun ve başarılarınızı paylaşın."
+    },
+    "mobile": {
+      "title": "Mobil Öncelikli",
+      "description": "Duyarlı mobil uygulamamızla antrenmanlarınıza her yerden erişin."
+    },
+    "availability": {
+      "title": "7/24 Erişilebilirlik",
+      "description": "AI koçunuz motivasyon veya rehberliğe ihtiyaç duyduğunuzda her zaman yanınızda."
+    },
+    "achievements": {
+      "title": "Başarı Sistemi",
+      "description": "Fitness yolculuğunuzda kilometre taşlarına ulaştıkça rozetler ve ödüller kazanın."
+    },
+    "cta": "Tüm Özellikleri Keşfet"
+  },
+  "howItWorks": {
+    "title": "Nasıl Çalışır",
+    "subtitle": "Çalışır",
+    "description": "Sadece 3 basit adımda başlayın ve AI ile fitness yolculuğunuzu dönüştürün",
+    "step1": {
+      "title": "Tara ve Analiz Et",
+      "description": "Telefon kameranızı kullanarak hızlı bir vücut taraması yapın. AI'mız duruşunuzu, vücut kompozisyonunuzu ve fitness seviyenizi analiz eder.",
+      "features": "3D vücut analizi, Duruş değerlendirmesi, Fitness seviye tespiti, Hedef belirleme",
+      "stepText": "3 Adımdan 1'i"
+    },
+    "step2": {
+      "title": "AI Planınızı Oluşturur",
+      "description": "Gelişmiş AI'mız, vücudunuz ve hedeflerinize özel olarak kişiselleştirilmiş antrenman ve beslenme planı oluşturur.",
+      "features": "Özel antrenman rutinleri, Kişiselleştirilmiş yemek planları, İlerleme takibi, Uyarlanabilir programlama",
+      "stepText": "3 Adımdan 2'si"
+    },
+    "step3": {
+      "title": "Antrenman Yap ve Dönüş",
+      "description": "AI koçunuzun rehberliğini takip edin, gerçek zamanlı form düzeltmeleri ve motivasyonla fitness hedeflerinize ulaşın.",
+      "features": "Gerçek zamanlı koçluk, Form düzeltmeleri, İlerleme izleme, Başarı ödülleri",
+      "stepText": "3 Adımdan 3'ü"
+    },
+    "cta": "Dönüşümünüze Başlayın"
+  },
+  "successStories": {
+    "title": "Başarı Hikayeleri",
+    "subtitle": "Gerçek",
+    "description": "AI fitness koçumuzun dünya çapında hayatları nasıl dönüştürdüğünü görün",
+    "achievementsTitle": "Temel Başarılar",
+    "before": "Öncesi",
+    "after": "Sonrası",
+    "beforeDescription": "Tutarlılık ve motivasyon konusunda zorlanıyordu",
+    "afterDescription": "Artık maraton koşuyor ve kendini harika hissediyor",
+    "story": {
+      "name": "Jessica Martinez",
+      "title": "Pazarlama Yöneticisi, 28",
+      "quote": "AI koçum yoğun programımı anladı ve gerçekten hayatıma uygun antrenmanlar oluşturdu. Hiç bu kadar güçlü ve kendinden emin olmamıştım!",
+      "stats": {
+        "weight": {
+          "value": "25 lbs",
+          "label": "Verilen Kilo"
+        },
+        "muscle": {
+          "value": "8 lbs",
+          "label": "Kazanılan Kas"
+        },
+        "duration": {
+          "value": "6 ay",
+          "label": "Süre"
+        }
+      },
+      "achievements": "25 lbs verdim, 8 lbs kas kazandım, İlk maratonumu tamamladım, Uyku kalitemi iyileştirdim"
+    },
+    "cta": "Başarı Hikayenizi Başlatın"
+  },
+  "testimonials": {
+    "title": "Kullanıcı Yorumları",
+    "subtitle": "Kullanıcılarımızın",
+    "description": "AI fitness koçumuzla hayatlarını dönüştüren binlerce memnun kullanıcıya katılın",
+    "testimonial": {
+      "quote": "Uzun saatler çalışan biri olarak, 20 dakikalık hızlı antrenmanlar mükemmel. AI tam olarak neye ihtiyacım olduğunu ve ne zaman ihtiyacım olduğunu biliyor. Şimdiye kadarki en iyi fitness yatırımı!",
+      "author": {
+        "name": "Mike Chen",
+        "title": "Yazılım Geliştirici"
+      }
+    },
+    "stats": {
+      "users": {
+        "value": "50K+",
+        "label": "Aktif Kullanıcı"
+      },
+      "rating": {
+        "value": "4.9★",
+        "label": "App Store Puanı"
+      },
+      "success": {
+        "value": "%95",
+        "label": "Başarı Oranı"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Planınızı Seçin",
+    "subtitle": "Fitness dönüşümünüze bugün başlayın",
+    "description": "Fitness yolculuğunuz için mükemmel planı seçin. Tüm planlar farklı kişiselleştirme ve destek seviyeleriyle temel AI özelliklerimizi içerir.",
+    "monthly": "Aylık",
+    "annual": "Yıllık",
+    "save40": "%40 Tasarruf",
+    "mostPopular": "En Popüler",
+    "guarantee": "30 Gün Para İade Garantisi",
+    "testimonial": "Birçok fitness uygulaması denedim, ama bu gerçekten işe yarıyor. AI koçu 7/24 kişisel antrenörünüz olmak gibi.",
+    "plans": {
+      "free": {
+        "name": "Ücretsiz",
+        "description": "Başlangıç için mükemmel",
+        "price": "₺0",
+        "period": "/ay",
+        "buttonText": "Başla",
+        "features": "Temel antrenman planları,İlerleme takibi,Topluluk erişimi,Mobil uygulama",
+        "originalPrice": null,
+        "savings": null
+      },
+      "pro": {
+        "name": "Pro",
+        "description": "En popüler seçim",
+        "price": "₺19",
+        "period": "/ay",
+        "buttonText": "Pro'ya Geç",
+        "features": "AI destekli antrenmanlar,Form analizi,Beslenme koçluğu,Gelişmiş analitik,Öncelikli destek",
+        "originalPrice": "₺29",
+        "savings": "₺10 Tasarruf"
+      },
+      "elite": {
+        "name": "Elite",
+        "description": "Ciddi sporcular için",
+        "price": "₺39",
+        "period": "/ay",
+        "buttonText": "Premium'a Geç",
+        "features": "Pro'daki her şey,Kişisel antrenör AI,Özel yemek planları,1'e 1 koçluk görüşmeleri,Premium topluluk",
+        "originalPrice": "₺59",
+        "savings": "₺20 Tasarruf"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Kullanıcılarımız Ne Diyor",
+    "subtitle": "Fitness'larını AI ile dönüştüren binlerce memnun kullanıcıya katılın",
+    "description": "AI destekli platformumuzla fitness hedeflerine ulaşan gerçek insanların gerçek hikayeleri",
+    "testimonial": {
+      "quote": "Bu uygulama fitness yaklaşımımı tamamen değiştirdi. AI koçu, çalıştığım herhangi bir antrenörden vücudumu daha iyi anlıyor.",
+      "author": {
+        "name": "Michael Chen",
+        "title": "Yazılım Mühendisi, 30 kg verdi"
+      }
+    },
+    "stats": {
+      "users": {
+        "value": "50K+",
+        "label": "Mutlu Kullanıcı"
+      },
+      "rating": {
+        "value": "4.9",
+        "label": "App Store Puanı"
+      },
+      "success": {
+        "value": "95%",
+        "label": "Başarı Oranı"
+      }
+    }
+  },
+  "faq": {
+    "title": "Sıkça Sorulan Sorular",
+    "subtitle": "Bilmeniz gereken her şey",
+    "description": "AI destekli fitness platformumuz hakkında yaygın soruların cevaplarını bulun",
+    "faqs": [
+      {
+        "question": "AI koçu nasıl çalışır?",
+        "answer": "AI koçumuz fitness seviyenizi, hedeflerinizi ve tercihlerinizi analiz ederek kişiselleştirilmiş antrenman planları oluşturur. İlerlemenize uyum sağlar ve egzersizler sırasında gerçek zamanlı geri bildirim sağlar."
+      },
+      {
+        "question": "Ücretsiz deneme mevcut mu?",
+        "answer": "Evet! Tüm yeni kullanıcılar için 7 günlük ücretsiz deneme sunuyoruz. Herhangi bir taahhüt olmadan tüm premium özellikleri deneyimleyebilirsiniz."
+      },
+      {
+        "question": "Uygulamayı çevrimdışı kullanabilir miyim?",
+        "answer": "Evet, antrenman planlarını indirebilir ve uygulamayı çevrimdışı kullanabilirsiniz. Ancak AI özellikleri ve gerçek zamanlı analiz internet bağlantısı gerektirir."
+      },
+      {
+        "question": "Hangi cihazlar destekleniyor?",
+        "answer": "Uygulamamız iOS ve Android cihazlarda çalışır. Ayrıca tüm modern tarayıcılarda çalışan bir web sürümümüz de var."
+      },
+      {
+        "question": "Form analizi ne kadar doğru?",
+        "answer": "AI form analizimiz %95 doğrulukta ve hareketlerinizi takip etmek ve gerçek zamanlı geri bildirim sağlamak için gelişmiş bilgisayar görüşü kullanır."
+      },
+      {
+        "question": "Aboneliğimi istediğim zaman iptal edebilir miyim?",
+        "answer": "Evet, aboneliğinizi istediğiniz zaman iptal edebilirsiniz. Faturalandırma döneminizin sonuna kadar premium özelliklere erişiminiz devam edecek."
+      },
+      {
+        "question": "Beslenme rehberliği sunuyor musunuz?",
+        "answer": "Evet! Pro ve Elite planlarımız fitness hedeflerinize uygun özel yemek planları ile kişiselleştirilmiş beslenme koçluğu içerir."
+      },
+      {
+        "question": "Verilerim güvenli mi?",
+        "answer": "Kesinlikle. Kurumsal düzeyde şifreleme kullanıyoruz ve kişisel verilerinizi üçüncü taraflarla asla paylaşmıyoruz. Gizliliğiniz önceliğimizdir."
+      }
+    ],
+    "contactTitle": "Hala sorularınız var mı?",
+    "contactDescription": "Destek ekibimiz fitness yolculuğunuzdan en iyi şekilde yararlanmanız için burada.",
+    "contactButton": "Destekle İletişime Geç"
+  },
+  "download": {
+    "title": {
+      "part1": "Hazır mısın",
+      "part2": "Hayatını Dönüştürmeye?"
+    },
+    "description": "AI destekli fitness koçumuzla vücutlarını ve zihinlerini dönüştüren 100.000'den fazla kullanıcıya katılın. Yolculuğunuza bugün başlayın!",
+    "freeTrial": "7 günlük ücretsiz denemenizi başlatın",
+    "download": {
+      "ios": "iOS için İndir",
+      "android": "Android için İndir"
+    },
+    "stats": {
+      "users": "100K+ Kullanıcı",
+      "rating": "4.9★ Puan",
+      "app": "2024 En İyi Uygulama",
+      "secure": "%100 Güvenli"
+    },
+    "features": {
+      "noCard": "Kredi Kartı Gerekmez",
+      "cancel": "İstediğin Zaman İptal Et",
+      "fullAccess": "Tam Erişim",
+      "support": "7/24 Destek"
+    }
+  },
+  "cta": {
+    "title": "Fitness'ınızı Dönüştürmeye Hazır mısınız?",
+    "subtitle": "Fitness'ın geleceğini deneyimleyen binlerce kullanıcıya katılın",
+    "button": "Ücretsiz Denemeye Başla"
+  },
+  "footer": {
+    "brandName": "Fitness Koçu",
+    "description": "Fitness ipuçları ve başarı hikayeleri için bizi takip edin",
+    "links": {
+      "company": "Şirket",
+      "privacy": "Gizlilik Politikası",
+      "terms": "Hizmet Şartları",
+      "support": "Destek",
+      "about": "Hakkımızda"
+    },
+    "stats": {
+      "title": "Etkimiz",
+      "users": "Aktif Kullanıcı",
+      "workouts": "Tamamlanan Antrenman",
+      "success": "Başarı Oranı"
+    },
+    "copyright": "© 2024 AI Fitness Koçu. Tüm hakları saklıdır."
+  },
+  "admin": {
+    "sidebar": {
+      "title": "Admin Paneli",
+      "dashboard": "Kontrol Paneli",
+      "users": "Kullanıcılar",
+      "workouts": "Antrenmanlar",
+      "nutrition": "Beslenme",
+      "challenges": "Meydan Okumalar",
+      "content": "İçerik",
+      "notifications": "Bildirimler",
+      "subscriptions": "Abonelikler",
+      "analytics": "Analitik",
+      "settings": "Ayarlar",
+      "adminName": "Admin Kullanıcı",
+      "adminRole": "Yönetici",
+      "help": "Yardım",
+      "logout": "Çıkış"
+    },
+    "header": {
+      "searchPlaceholder": "Ara...",
+      "language": "Dil",
+      "adminName": "Admin Kullanıcı",
+      "adminRole": "Yönetici",
+      "myAccount": "Hesabım",
+      "profile": "Profil",
+      "settings": "Ayarlar",
+      "logout": "Çıkış"
+    },
+    "dashboard": {
+      "title": "Kontrol Paneli",
+      "subtitle": "Tekrar hoş geldiniz! Fitness uygulamanızda bugün neler oluyor.",
+      "stats": {
+        "totalUsers": "Toplam Kullanıcı",
+        "premiumSubscriptions": "Premium Abonelikler",
+        "monthlyRevenue": "Aylık Gelir",
+        "retentionRate": "Tutma Oranı"
+      },
+      "activities": {
+        "newUser": "Yeni kullanıcı kaydoldu",
+        "newSubscription": "Yeni premium abonelik",
+        "workoutCompleted": "Antrenman tamamlandı",
+        "challengeStarted": "Meydan okuma başlatıldı"
+      },
+      "features": {
+        "workouts": "Antrenmanlar",
+        "nutrition": "Beslenme",
+        "challenges": "Meydan Okumalar"
+      },
+      "recentActivity": "Son Aktiviteler",
+      "recentActivityDesc": "Sisteminizdeki son aktiviteler",
+      "topFeatures": "En Çok Kullanılan Özellikler",
+      "topFeaturesDesc": "Bu ay en popüler özellikler",
+      "viewAllActivity": "Tüm Aktiviteleri Görüntüle",
+      "viewAllFeatures": "Tüm Özellikleri Görüntüle",
+      "quickActions": "Hızlı İşlemler",
+      "quickActionsDesc": "Yaygın yönetim görevleri",
+      "actions": {
+        "manageUsers": "Kullanıcıları Yönet",
+        "manageWorkouts": "Antrenmanları Yönet",
+        "manageChallenges": "Meydan Okumaları Yönet",
+        "sendNotifications": "Bildirim Gönder"
+      }
+    },
+    "users": {
+      "title": "Kullanıcı Yönetimi",
+      "subtitle": "Fitness uygulamanızın kullanıcılarını, aboneliklerini ve izinlerini yönetin",
+      "searchPlaceholder": "Kullanıcı ara...",
+      "filterByStatus": "Duruma göre filtrele",
+      "allUsers": "Tüm Kullanıcılar",
+      "premiumUsers": "Premium Kullanıcılar",
+      "freeUsers": "Ücretsiz Kullanıcılar",
+      "bannedUsers": "Yasaklı Kullanıcılar",
+      "exportData": "Veri Dışa Aktar",
+      "lastActive": "Son aktif",
+      "subscription": "Abonelik",
+      "actions": "İşlemler",
+      "viewDetails": "Detayları Görüntüle",
+      "editUser": "Kullanıcıyı Düzenle",
+      "upgradeToPremium": "Premium'a Yükselt",
+      "downgradeToFree": "Ücretsiz'e Düşür",
+      "banUser": "Kullanıcıyı Yasakla",
+      "unbanUser": "Kullanıcının Yasağını Kaldır",
+      "previous": "Önceki",
+      "next": "Sonraki"
+    },
+    "workouts": {
+      "title": "Antrenman Yönetimi",
+      "subtitle": "Antrenman rutinleri, kategoriler ve AI önerileri oluşturun ve yönetin",
+      "searchPlaceholder": "Antrenman ara...",
+      "filterByCategory": "Kategoriye göre filtrele",
+      "filterByLevel": "Seviyeye göre filtrele",
+      "allCategories": "Tüm Kategoriler",
+      "allLevels": "Tüm Seviyeler",
+      "cardio": "Kardiyo",
+      "strength": "Güç",
+      "flexibility": "Esneklik",
+      "beginner": "Başlangıç",
+      "intermediate": "Orta",
+      "advanced": "İleri",
+      "addWorkout": "Antrenman Ekle",
+      "actions": "İşlemler",
+      "viewDetails": "Detayları Görüntüle",
+      "editWorkout": "Antrenmanı Düzenle",
+      "previewVideo": "Videoyu Önizle",
+      "deleteWorkout": "Antrenmanı Sil",
+      "categories": "Antrenman Kategorileri",
+      "categoriesDesc": "Antrenman kategorilerini ve ayarlarını yönetin"
+    },
+    "nutrition": {
+      "title": "Beslenme Yönetimi",
+      "subtitle": "Tarifler, yemek planları ve beslenme içeriğini yönetin",
+      "searchPlaceholder": "Tarif ara...",
+      "filterByCategory": "Kategoriye göre filtrele",
+      "allCategories": "Tüm Kategoriler",
+      "breakfast": "Kahvaltı",
+      "lunch": "Öğle Yemeği",
+      "dinner": "Akşam Yemeği",
+      "snack": "Atıştırmalık",
+      "addRecipe": "Tarif Ekle",
+      "recipes": "Tarifler",
+      "mealPlans": "Yemek Planları",
+      "actions": "İşlemler",
+      "viewDetails": "Detayları Görüntüle",
+      "editRecipe": "Tarifi Düzenle",
+      "deleteRecipe": "Tarifi Sil",
+      "viewPlan": "Planı Görüntüle",
+      "editPlan": "Planı Düzenle",
+      "deletePlan": "Planı Sil",
+      "categories": "Tarif Kategorileri",
+      "categoriesDesc": "Tarif kategorilerini ve beslenme bilgilerini yönetin"
+    },
+    "challenges": {
+      "title": "Meydan Okumalar ve Oyunlaştırma",
+      "subtitle": "Fitness meydan okumaları, rozetler ve liderlik tabloları oluşturun ve yönetin",
+      "searchPlaceholder": "Meydan okuma ara...",
+      "filterByStatus": "Duruma göre filtrele",
+      "allStatuses": "Tüm Durumlar",
+      "active": "Aktif",
+      "upcoming": "Yaklaşan",
+      "completed": "Tamamlanan",
+      "createChallenge": "Meydan Okuma Oluştur",
+      "challenges": "Meydan Okumalar",
+      "badges": "Rozetler",
+      "leaderboard": "Liderlik Tablosu",
+      "actions": "İşlemler",
+      "viewDetails": "Detayları Görüntüle",
+      "editChallenge": "Meydan Okumayı Düzenle",
+      "pauseChallenge": "Meydan Okumayı Duraklat",
+      "startChallenge": "Meydan Okumayı Başlat",
+      "deleteChallenge": "Meydan Okumayı Sil",
+      "leaderboardDesc": "Meydan okumalarda en iyi performans gösteren kullanıcılar"
+    },
+    "content": {
+      "title": "İçerik Yönetimi",
+      "subtitle": "Blog yazıları, AI ayarları ve medya kütüphanesini yönetin",
+      "searchPlaceholder": "İçerik ara...",
+      "filterByType": "Türe göre filtrele",
+      "allTypes": "Tüm Türler",
+      "fitness": "Fitness",
+      "nutrition": "Beslenme",
+      "wellness": "Sağlık",
+      "createPost": "Yazı Oluştur",
+      "blog": "Blog",
+      "aiSettings": "AI Ayarları",
+      "media": "Medya",
+      "actions": "İşlemler",
+      "viewPost": "Yazıyı Görüntüle",
+      "editPost": "Yazıyı Düzenle",
+      "viewAnalytics": "Analitiği Görüntüle",
+      "deletePost": "Yazıyı Sil",
+      "mediaLibrary": "Medya Kütüphanesi",
+      "mediaLibraryDesc": "Medya dosyalarınızı ve varlıklarınızı yönetin"
+    },
+    "notifications": {
+      "title": "Bildirimler",
+      "subtitle": "Push bildirimleri ve kullanıcı hedeflemesini yönetin",
+      "searchPlaceholder": "Kampanya ara...",
+      "filterByStatus": "Duruma göre filtrele",
+      "allStatuses": "Tüm Durumlar",
+      "sent": "Gönderildi",
+      "scheduled": "Zamanlandı",
+      "draft": "Taslak",
+      "createCampaign": "Kampanya Oluştur",
+      "campaigns": "Kampanyalar",
+      "scheduled": "Zamanlanan",
+      "segments": "Segmentler",
+      "actions": "İşlemler",
+      "viewDetails": "Detayları Görüntüle",
+      "editCampaign": "Kampanyayı Düzenle",
+      "sendNow": "Şimdi Gönder",
+      "deleteCampaign": "Kampanyayı Sil",
+      "editSchedule": "Zamanlamayı Düzenle",
+      "cancelSchedule": "Zamanlamayı İptal Et",
+      "editSegment": "Segmenti Düzenle",
+      "viewUsers": "Kullanıcıları Görüntüle",
+      "deleteSegment": "Segmenti Sil"
+    },
+    "subscriptions": {
+      "title": "Abonelikler ve Fiyatlandırma",
+      "subtitle": "Abonelik planları, fiyatlandırma ve platform entegrasyonlarını yönetin",
+      "searchPlaceholder": "Plan ara...",
+      "filterByStatus": "Duruma göre filtrele",
+      "allStatuses": "Tüm Durumlar",
+      "active": "Aktif",
+      "inactive": "Pasif",
+      "createPlan": "Plan Oluştur",
+      "plans": "Planlar",
+      "revenue": "Gelir",
+      "integrations": "Entegrasyonlar",
+      "actions": "İşlemler",
+      "viewDetails": "Detayları Görüntüle",
+      "viewSubscribers": "Aboneleri Görüntüle",
+      "viewAnalytics": "Analitiği Görüntüle",
+      "deletePlan": "Planı Sil",
+      "configure": "Yapılandır",
+      "syncNow": "Şimdi Senkronize Et"
+    },
+    "settings": {
+      "title": "Ayarlar",
+      "subtitle": "Uygulama ayarları, admin kullanıcıları ve sistem yapılandırmasını yönetin",
+      "saveChanges": "Değişiklikleri Kaydet",
+      "general": "Genel",
+      "admins": "Adminler",
+      "apiKeys": "API Anahtarları",
+      "legal": "Yasal",
+      "appSettings": "Uygulama Ayarları",
+      "appSettingsDesc": "Genel uygulama ayarlarını yapılandırın",
+      "appName": "Uygulama Adı",
+      "defaultLanguage": "Varsayılan Dil",
+      "defaultTheme": "Varsayılan Tema",
+      "timezone": "Saat Dilimi",
+      "featureToggles": "Özellik Geçişleri",
+      "featureTogglesDesc": "Uygulama özelliklerini etkinleştirin veya devre dışı bırakın",
+      "adminUsers": "Admin Kullanıcıları",
+      "addAdmin": "Admin Ekle",
+      "actions": "İşlemler",
+      "viewDetails": "Detayları Görüntüle",
+      "editPermissions": "İzinleri Düzenle",
+      "removeAdmin": "Admini Kaldır",
+      "addApiKey": "API Anahtarı Ekle",
+      "viewKey": "Anahtarı Görüntüle",
+      "deleteKey": "Anahtarı Sil",
+      "legalDocuments": "Yasal Belgeler",
+      "legalDocumentsDesc": "Gizlilik politikası, hizmet şartları ve diğer yasal belgeleri yönetin",
+      "systemStatus": "Sistem Durumu",
+      "systemStatusDesc": "Sistem sağlığını ve hizmet durumunu izleyin"
+    },
+    "analytics": {
+      "title": "Analitik",
+      "subtitle": "Kullanıcı davranışı, etkileşim ve uygulama performansını takip edin",
+      "overview": "Genel Bakış",
+      "users": "Kullanıcılar",
+      "features": "Özellikler",
+      "funnel": "Huni",
+      "deviceStats": "Cihaz İstatistikleri",
+      "deviceStatsDesc": "Platformlar arası kullanıcı dağılımı",
+      "userRetention": "Kullanıcı Tutma",
+      "userRetentionDesc": "Kullanıcıların zaman içinde nasıl geri döndüğünü takip edin",
+      "featureUsage": "Özellik Kullanımı",
+      "featureUsageDesc": "En popüler uygulama özellikleri",
+      "conversionFunnel": "Dönüşüm Hunisi",
+      "conversionFunnelDesc": "Kullanıcı yolculuğunu indirmeden premium'a kadar takip edin"
+    }
+  }
+}
